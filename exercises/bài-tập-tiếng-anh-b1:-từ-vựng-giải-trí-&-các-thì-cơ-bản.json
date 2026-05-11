@@ -1,0 +1,109 @@
+{
+  "title": "Bài tập Tiếng Anh B1: Từ vựng Giải trí & Các thì cơ bản",
+  "category": "Ngữ pháp & Từ vựng B1",
+  "questions": [
+    {
+      "questionText": "My brother ________ (be) crazy about video games, so he ________ (play) them every evening.",
+      "questionType": "Multiple Choice",
+      "option1": "is / plays",
+      "option2": "is being / is playing",
+      "option3": "was / played",
+      "option4": "has been / played",
+      "correctAnswer": "1",
+      "timeInSeconds": 30,
+      "answerExplanation": "'be' ở đây mang nghĩa trạng thái (stative verb) nên không dùng thì tiếp diễn. 'every evening' là dấu hiệu của thì Hiện tại đơn chỉ thói quen."
+    },
+    {
+      "questionText": "While I ________ (listen) to classical music, my neighbor suddenly ________ (turn up) the volume of his TV.",
+      "questionType": "Multiple Choice",
+      "option1": "listened / was turning",
+      "option2": "was listening / turned up",
+      "option3": "listen / turns",
+      "option4": "used to listen / turned",
+      "correctAnswer": "2",
+      "timeInSeconds": 45,
+      "answerExplanation": "Thì Quá khứ tiếp diễn (was listening) diễn tả hành động đang xảy ra thì một hành động khác ở Quá khứ đơn (turned up) xen vào."
+    },
+    {
+      "questionText": "He ________ (be) a champion, but he recently ________ (give up) playing competitively.",
+      "questionType": "Multiple Choice",
+      "option1": "used to be / gave up",
+      "option2": "was being / gives up",
+      "option3": "is / used to give up",
+      "option4": "used to being / gave up",
+      "correctAnswer": "1",
+      "timeInSeconds": 45,
+      "answerExplanation": "'used to be' chỉ một trạng thái từng có trong quá khứ nay không còn. 'gave up' là hành động đã hoàn tất trong quá khứ."
+    },
+    {
+      "questionText": "The athletes ________ (train) really hard at the gym these days because they ________ (want) to win the competition.",
+      "questionType": "Multiple Choice",
+      "option1": "are training / are wanting",
+      "option2": "train / want",
+      "option3": "are training / want",
+      "option4": "trained / wanted",
+      "correctAnswer": "3",
+      "timeInSeconds": 45,
+      "answerExplanation": "'these days' dấu hiệu Hiện tại tiếp diễn (are training). Tuy nhiên 'want' là động từ trạng thái (stative verb) nên chỉ chia ở Hiện tại đơn."
+    },
+    {
+      "questionText": "Chọn những câu ĐÚNG về mặt ngữ pháp (chú ý Stative verbs và cấu trúc used to):",
+      "questionType": "Checkbox",
+      "option1": "The coach is wanting the team to win.",
+      "option2": "We were eating out when the game started.",
+      "option3": "She didn't used to be interested in board games.",
+      "option4": "I am playing the guitar on stage right now.",
+      "correctAnswer": "2,4",
+      "timeInSeconds": 60,
+      "answerExplanation": "Câu 1 sai vì 'want' là stative verb. Câu 3 sai chính tả vì mượn trợ động từ 'didn't' thì 'use' không thêm 'd'."
+    },
+    {
+      "questionText": "Điền một từ thích hợp: My doctor told me I should start doing a sport, so I decided to ______ up tennis.",
+      "questionType": "Fill-in-the-Blank",
+      "option1": "take",
+      "option2": "Take",
+      "timeInSeconds": 20
+    },
+    {
+      "questionText": "I ________ (not / think) he ________ (be) very keen on joining in the play.",
+      "questionType": "Multiple Choice",
+      "option1": "am not thinking / is",
+      "option2": "don't think / is",
+      "option3": "don't think / is being",
+      "option4": "didn't thought / was",
+      "correctAnswer": "2",
+      "timeInSeconds": 30,
+      "answerExplanation": "'think' mang nghĩa 'cho rằng, nghĩ rằng' (quan điểm) là stative verb, chỉ dùng ở Hiện tại đơn."
+    },
+    {
+      "questionText": "The opponent ________ (score) a goal while our captain ________ (argue) with the referee.",
+      "questionType": "Multiple Choice",
+      "option1": "scored / was arguing",
+      "option2": "was scoring / argued",
+      "option3": "scores / is arguing",
+      "option4": "used to score / was arguing",
+      "correctAnswer": "1",
+      "timeInSeconds": 45,
+      "answerExplanation": "Hành động 'tranh cãi' đang kéo dài (was arguing) thì hành động 'ghi bàn' (scored) chen ngang cắt đứt."
+    },
+    {
+      "questionText": "Chọn những câu kết hợp ĐÚNG từ vựng và cấu trúc 'used to':",
+      "questionType": "Checkbox",
+      "option1": "They used to carrying on the match despite the rain.",
+      "option2": "I used to be a big fan of this band, but now I am bored with their music.",
+      "option3": "He used to own a lot of classical music CDs when he was young.",
+      "option4": "The musician used to performing on stage.",
+      "correctAnswer": "2,3",
+      "timeInSeconds": 60,
+      "answerExplanation": "Cấu trúc đúng là 'used to + V(nguyên thể)'. Câu 1 và 4 sai vì dùng V-ing sau used to."
+    },
+    {
+      "questionText": "Điền thì Quá khứ đơn của từ trong ngoặc: The referee _____ (send) the player off the field because he cheated.",
+      "questionType": "Fill-in-the-Blank",
+      "option1": "sent",
+      "option2": "Sent",
+      "timeInSeconds": 20
+    }
+  ],
+  "id": "b323l5bph"
+}
